@@ -2101,6 +2101,24 @@ export const listings: JobListing[] = [
     ],
   },
   {
+    id: "datadome",
+    title: "DataDome",
+    websiteUrl: "https://datadome.co",
+    description:
+      "Cybersecurity company providing real-time bot and agent-trust management. Uses AI to distinguish human, bot, and AI-agent traffic, protecting websites, apps, APIs, and MCP servers against scraping, account takeover, credential stuffing, DDoS, and ad fraud.",
+    tags: ["AI", "SaaS", "France"],
+    extraLinks: [
+      {
+        label: "Careers page",
+        url: "https://careers.datadome.co/en/open-positions",
+      },
+      {
+        label: "LinkedIn",
+        url: "https://www.linkedin.com/company/datadome",
+      },
+    ],
+  },
+  {
     id: "datagalaxy",
     title: "DataGalaxy",
     websiteUrl: "https://www.datagalaxy.com",
@@ -3138,6 +3156,24 @@ export const listings: JobListing[] = [
       {
         label: "LinkedIn",
         url: "https://www.linkedin.com/company/gameloft",
+      },
+    ],
+  },
+  {
+    id: "gamescribes",
+    title: "GameScribes",
+    websiteUrl: "https://www.gamescribes.com",
+    description:
+      "Video-game localization company providing translation, audio, dubbing, and linguistic QA across roughly 50 languages and 100+ dialects. Supports studios worldwide through a network of freelance linguists, testers, and dubbing professionals.",
+    tags: ["Media", "Worldwide"],
+    extraLinks: [
+      {
+        label: "Careers page",
+        url: "https://www.gamescribes.com/join-us",
+      },
+      {
+        label: "LinkedIn",
+        url: "https://www.linkedin.com/company/gamescribes",
       },
     ],
   },
@@ -7696,6 +7732,24 @@ export const listings: JobListing[] = [
     ],
   },
   {
+    id: "semble",
+    title: "Semble",
+    websiteUrl: "https://www.semble.io",
+    description:
+      "Healthcare practice-management and electronic-health-record platform for private providers. Helps clinics manage bookings, clinical notes, e-prescriptions, billing, patient communication, and multi-site operations in one connected system.",
+    tags: ["SaaS", "Europe"],
+    extraLinks: [
+      {
+        label: "Careers page",
+        url: "https://www.semble.io/careers",
+      },
+      {
+        label: "LinkedIn",
+        url: "https://www.linkedin.com/company/semble-health",
+      },
+    ],
+  },
+  {
     id: "seyna",
     title: "Seyna",
     websiteUrl: "https://www.seyna.eu",
@@ -9004,6 +9058,20 @@ export const listings: JobListing[] = [
       {
         label: "LinkedIn",
         url: "https://www.linkedin.com/company/unikraft-sdk",
+      },
+    ],
+  },
+  {
+    id: "unipile",
+    title: "Unipile",
+    websiteUrl: "https://www.unipile.com",
+    description:
+      "Unified messaging API for developers and SaaS products. Connects LinkedIn, email, WhatsApp, Instagram, Telegram, and calendars through one REST API, enabling inbox synchronization, automated outreach, and multi-channel messaging features.",
+    tags: ["AI", "SaaS", "France"],
+    extraLinks: [
+      {
+        label: "Careers page",
+        url: "https://www.unipile.com/careers",
       },
     ],
   },
