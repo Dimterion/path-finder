@@ -149,4 +149,43 @@ export const platforms: JobPlatform[] = [
       },
     ],
   },
+  {
+    id: "jobfound",
+    title: "Jobfound",
+    websiteUrl: "https://jobfound.org",
+    description: "",
+    tags: [],
+    extraLinks: [
+      {
+        label: "",
+        url: "",
+      },
+    ],
+  },
+  {
+    id: "the_hub",
+    title: "The Hub",
+    websiteUrl: "https://thehub.io",
+    description: "",
+    tags: [],
+    extraLinks: [
+      {
+        label: "",
+        url: "",
+      },
+    ],
+  },
+  {
+    id: "station_f",
+    title: "Station F",
+    websiteUrl: "https://jobs.stationf.co",
+    description: "",
+    tags: [],
+    extraLinks: [
+      {
+        label: "",
+        url: "",
+      },
+    ],
+  },
 ];
