@@ -153,12 +153,13 @@ export const platforms: JobPlatform[] = [
     id: "jobfound",
     title: "Jobfound",
     websiteUrl: "https://jobfound.org",
-    description: "",
-    tags: [],
+    description:
+      "Use Jobfound primarily as a job aggregator that pulls listings from across the web into a single searchable feed. It is especially useful for remote, hybrid, and on-site roles in the US, UK, and India, plus worldwide remote positions. Browse the aggregated feed for discovery, then click through to apply directly on the employer's career page or original job board—Jobfound does not act as an intermediary.",
+    tags: ["Jobs", "Aggregator", "Remote"],
     extraLinks: [
       {
-        label: "",
-        url: "",
+        label: "Remote Jobs",
+        url: "https://jobfound.org/remote",
       },
     ],
   },
@@ -166,12 +167,13 @@ export const platforms: JobPlatform[] = [
     id: "the_hub",
     title: "The Hub",
     websiteUrl: "https://thehub.io",
-    description: "",
-    tags: [],
+    description:
+      "Use The Hub primarily for startup and scale-up opportunities in the Nordic region (Denmark, Sweden, Finland, Norway, and Iceland). It is especially useful if you want to work at early-stage or growth companies rather than established corporations. Browse roles by country or startup, and apply through the platform's lightweight application process—The Hub connects candidates directly with hiring startups without acting as a staffing agency.",
+    tags: ["Jobs", "Startup", "Nordic"],
     extraLinks: [
       {
-        label: "",
-        url: "",
+        label: "About The Hub",
+        url: "https://thehub.io/about",
       },
     ],
   },
@@ -179,12 +181,13 @@ export const platforms: JobPlatform[] = [
     id: "station_f",
     title: "Station F",
     websiteUrl: "https://jobs.stationf.co",
-    description: "",
-    tags: [],
+    description:
+      "Use Station F's job board primarily to explore opportunities at the 1,000+ startups housed on its Paris campus. It is especially useful if you want to work in the French tech ecosystem and prefer a high-density startup environment over traditional corporate roles. All openings from resident startups are listed on the board, and you can also filter for roles with the Station F team itself.",
+    tags: ["Jobs", "Startup", "France"],
     extraLinks: [
       {
-        label: "",
-        url: "",
+        label: "Station F Team Jobs",
+        url: "https://jobs.stationf.co/companies/station-f",
       },
     ],
   },
