@@ -191,4 +191,32 @@ export const platforms: JobPlatform[] = [
       },
     ],
   },
+  {
+    id: "we_work_remotely",
+    title: "We Work Remotely",
+    websiteUrl: "https://weworkremotely.com",
+    description:
+      "Use We Work Remotely primarily for fully remote roles, especially in tech, design, customer support, and marketing. It is one of the largest and longest-running remote-only job boards, with listings from companies that are serious about remote hiring rather than treating it as an afterthought. Browse by category or use the search to filter by location and timezone, then apply directly through the platform or the employer's site. Note that some features require a paid subscription, though a free browsing option exists.",
+    tags: ["Remote", "Jobs", "Tech"],
+    extraLinks: [
+      {
+        label: "Remote Jobs",
+        url: "https://weworkremotely.com/categories/remote-programming-jobs",
+      },
+    ],
+  },
+  {
+    id: "google_careers",
+    title: "Google Careers",
+    websiteUrl: "https://www.google.com/about/careers",
+    description:
+      "Use Google Careers exclusively to apply for roles at Google itself, not as a general job search engine. It is useful if you are specifically targeting Google as an employer and want to browse openings by location, organization, or skills. Create a Careers Profile with your resume, then apply directly through the portal. Keep in mind that you can apply to a limited number of roles within a rolling window, so focus on the best matches.",
+    tags: ["Jobs", "Tech", "Company"],
+    extraLinks: [
+      {
+        label: "Search Jobs",
+        url: "https://www.google.com/about/careers/applications/jobs/results",
+      },
+    ],
+  },
 ];
